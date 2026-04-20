@@ -1,0 +1,11 @@
+body{
+    text-align: left;
+    
+    background-color:whitesmoke;
+}
+img{
+    align-items:flex-start;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+}
